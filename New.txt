@@ -1,0 +1,4 @@
+git init
+This is a new file
+
+Commit 1 done successfully
